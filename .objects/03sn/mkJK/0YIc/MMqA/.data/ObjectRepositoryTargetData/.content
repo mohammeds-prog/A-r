@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Y1KMbADtb0-fNb1wdrgQzA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="live6.dentrixascend.com/pm" CVScreenId="98ffcb5a-3df7-4d28-b10a-e11d71f71b66" CvElementArea="571, 195, 19, 19" CvType="ArrowButton" DesignTimeRectangle="572, 185, 20, 42" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='drop2' tag='A' /&gt;" Guid="d0413863-a1fb-472b-a193-889f25c6f005" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Dentrix Ascend - Overview' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="98ffcb5a-3df7-4d28-b10a-e11d71f71b66" CvTextArea="507, 197, 56, 13" CvTextArgument="Schedule" CvType="Text" DesignTimeRectangle="476, 185, 93, 42" FuzzySelectorArgument="&lt;webctrl class='split-nav-link' type='' parentid='mainNavigationBar' tag='SPAN' aaname='                                                  Schedule                     ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Schedule' /&gt;" Guid="a67f57f7-e3fc-47b8-9226-8b7ea61824c3" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="eee0a834fa81dbf3fd890f58f0e29638.png" xmlns="">0OYJLrFSLzkuYQocSPsSDaA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

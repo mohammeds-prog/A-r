@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="nD0Tvhrb7UuQgc1zqOF4iA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="live6.dentrixascend.com/pm" CVScreenId="e951ff81-d40a-4b92-8229-2640ea1fbc84" CvTextArea="339, 394, 136, 12" CvTextArgument="TSP Aging Master Data" CvType="Text" DesignTimeRectangle="308, 322, 200, 120" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='customReportList' tag='DIV' /&gt;" Guid="cc37f722-fa20-4520-8295-9ae52a4aa5d6" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Dentrix Ascend - Power Reporting' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e951ff81-d40a-4b92-8229-2640ea1fbc84" CvElementArea="371, 181, 80, 45" CvTextArea="404, 197, 37, 13" CvTextArgument="Home" CvType="Button" DesignTimeRectangle="373, 185, 74, 42" FuzzySelectorArgument="&lt;webctrl parentid='mainNavigationBar' tag='SPAN' type='' class='split-nav-link' aaname='                                                  Home                     ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Home' /&gt;" Guid="41bebfc8-d51b-49a2-92f9-b0a78eeb460c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0c81d101c5952f3f5104d772b663ffb2.png" xmlns="">0Lq-6cCWbykWGilTYDaObMw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

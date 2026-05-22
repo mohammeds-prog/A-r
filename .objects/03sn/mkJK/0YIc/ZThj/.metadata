@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Power Reporting(1)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "ZThjNLQvQEW9LadZtnBDYA",
+  "Reference": "ISs-zJM230qp5xP4EE2Szg/ZThjNLQvQEW9LadZtnBDYA",
+  "ParentRef": "ISs-zJM230qp5xP4EE2Szg/0YIc5KQvHUKCaxUNFxIHRg",
+  "Created": "2026-01-20T16:42:10.4773312Z",
+  "Updated": "2026-01-20T16:42:10.4773312Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

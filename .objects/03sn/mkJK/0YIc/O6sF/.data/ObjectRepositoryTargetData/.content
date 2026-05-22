@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Ztkx4t7Do0y0rYwmGr98Vw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="live6.dentrixascend.com/pm" CVScreenId="0752d443-a586-459e-82a5-5d5d3db2f0bf" CvElementArea="1049, 711, 89, 42" CvTextArea="1071, 725, 45, 16" CvTextArgument="Export" CvType="Button" DesignTimeRectangle="1049, 711, 89, 42" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="d76bb95e-797e-4816-a9c5-fc51943d1bf1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Dentrix Ascend - Power Reporting' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0752d443-a586-459e-82a5-5d5d3db2f0bf" CvElementArea="1144, 710, 89, 42" CvTextArea="1166, 724, 44, 14" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="1144, 710, 88, 42" ElementType="Button" Guid="db1585e4-2ed5-48fd-b54e-103dc4d1ea6b" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="cf261610605d738a6b195706f4e86dd9.png" xmlns="">0KSaC0Bl0WUC_u-owRWAqeQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
